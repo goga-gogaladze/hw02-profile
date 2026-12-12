@@ -1,5 +1,5 @@
-```text
 PS C:\Users\Goga Gogaladze\Desktop\10x\Lecture2> node profile.js
+```text
 Hi, I am Goga.
 I was born in 2003 in Tbilisi.
 I am: 23 years old.
